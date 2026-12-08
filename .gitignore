@@ -1,0 +1,26 @@
+# Secrets and local config: never commit these
+.env
+*.env
+.databrickscfg
+*.pem
+*.key
+secrets*
+
+# Data and artifacts
+*.pdf
+*.zip
+data/raw/
+mlruns/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# OS and editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
